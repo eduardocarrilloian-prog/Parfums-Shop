@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<link rel="icon" href="img/0053357d488a541feada06219997d317.jpg">
+<title>Parfums Shop</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#ffffff;--bg2:#f4f4f4;--card:#ffffff;--tx:#0b0b0b;--mu:#666666;--bd:#e4e4e4;--a:#0b0b0b;--b:#0b0b0b;--c:#0b0b0b;--pr:#a85d2c;--on:#ffffff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,'Segoe UI',sans-serif;overflow-x:hidden}
+nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:12px 18px;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--bd)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px;letter-spacing:.02em;text-transform:uppercase;color:var(--tx)}.logo img{width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid var(--a)}
+.links{display:flex;gap:16px;align-items:center;font-weight:600;font-size:14px}
+.links a{color:var(--tx);text-decoration:none}
+.cartbtn{position:relative;border:0;border-radius:999px;padding:9px 16px;font:700 14px system-ui;color:var(--on);background:var(--a);cursor:pointer}
+.cartbtn i{font-style:normal;background:var(--on);color:var(--a);border-radius:999px;padding:1px 7px;margin-left:6px;font-size:12px}
+.hero{text-align:center;padding:24px 20px 56px;background:var(--bg);color:var(--tx)}.hero .big{width:min(440px,86vw);height:auto;display:block;margin:0 auto 6px}
+.hero h1{margin:0 auto;max-width:780px;font-size:clamp(30px,7vw,60px);line-height:.98;letter-spacing:-.04em;font-weight:900}
+.slogan{font-weight:800;font-size:clamp(16px,4vw,24px);letter-spacing:.14em;text-transform:uppercase;margin:0 auto 30px;padding-bottom:10px;border-bottom:4px solid #f4b98d;display:table}.hero h1 span{background:linear-gradient(transparent 62%,#f4b98d 62%)}
+.hero p{color:#555;font-size:clamp(16px,3.5vw,20px);margin:18px auto 28px;max-width:520px}
+.cta{display:table;margin:0 auto;border:0;border-radius:999px;padding:15px 30px;font:800 16px system-ui;color:#fff;background:#0b0b0b;text-decoration:none;cursor:pointer;transition:transform .2s}
+.cta:hover{transform:translateY(-3px)}
+.strip{background:#0b0b0b;color:#f4b98d;border-bottom:1px solid #2a2a2a;font-weight:800;padding:12px 0;overflow:hidden;white-space:nowrap}
+.strip div{display:inline-block;animation:mq 22s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{max-width:1150px;margin:0 auto;padding:56px 18px 10px}
+h2{margin:0 0 6px;font-size:clamp(28px,6vw,44px);letter-spacing:-.03em;font-weight:900}
+.lead{color:var(--mu);margin:0 0 22px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chip{border:2px solid var(--bd);background:transparent;color:var(--tx);border-radius:999px;padding:9px 18px;font:700 14px system-ui;cursor:pointer}
+.chip.on{background:var(--a);border-color:var(--a);color:var(--on)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-6px);border-color:var(--a)}
+.ph{aspect-ratio:1;background:#fff;display:flex;align-items:center;justify-content:center;color:var(--mu);font-size:13px;position:relative}
+.ph img{width:100%;height:100%;object-fit:contain}
+.tag{position:absolute;left:10px;top:10px;background:#f4b98d;color:#0b0b0b;font-weight:800;font-size:11px;text-transform:uppercase;border-radius:999px;padding:4px 10px}
+.body{padding:14px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.nm{font-weight:800;font-size:18px;letter-spacing:-.01em}
+.pr{font-weight:900;font-size:20px;color:var(--pr)}
+.ds{color:var(--mu);font-size:14px;line-height:1.4;flex:1}
+.add{margin-top:8px;border:0;border-radius:14px;padding:12px;font:800 14px system-ui;color:var(--on);background:var(--a);cursor:pointer}
+.add:active{transform:scale(.97)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.step{background:var(--bg2);border-radius:22px;padding:22px}
+.step b{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--a);color:var(--on);font-size:18px;margin-bottom:10px}
+.step h3{margin:0 0 4px}.step p{margin:0;color:var(--mu);font-size:14px}
+footer{text-align:center;padding:60px 18px 110px;color:var(--mu)}
+footer .logo{font-size:22px;justify-content:center;margin-bottom:10px}footer .logo img{width:64px;height:64px}
+.empty{text-align:center;color:var(--mu);padding:30px}
+input,textarea{width:100%;background:var(--bg2);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:9px;font:14px system-ui}
+textarea{resize:vertical;min-height:60px}
+.row{display:flex;gap:6px;flex-wrap:wrap}
+.btn{border:1px solid var(--bd);background:var(--bg2);color:var(--tx);border-radius:999px;padding:8px 14px;font:700 13px system-ui;cursor:pointer}
+.btn.pri{background:var(--a);border-color:var(--a);color:var(--on)}.btn.del{color:#ff6b6b}
+.cfg{display:none;max-width:520px;margin:0 auto;padding:12px 18px;gap:6px;flex-direction:column}
+.edit .cfg{display:flex}
+.admin{position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;gap:8px;z-index:30}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:opacity .25s;z-index:40}
+.ov.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--bg);border-left:1px solid var(--bd);z-index:50;transform:translateX(100%);transition:transform .3s;display:flex;flex-direction:column;padding:18px;padding-top:calc(18px + env(safe-area-inset-top,0px));padding-bottom:calc(18px + env(safe-area-inset-bottom,0px))}
+.drawer.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.dh h3{margin:0;font-size:24px;font-weight:900}
+.items{flex:1;overflow:auto;display:flex;flex-direction:column;gap:10px}
+.it{display:flex;gap:10px;align-items:center;background:var(--card);border-radius:16px;padding:10px}
+.it img,.it .t{width:54px;height:54px;border-radius:12px;object-fit:cover;background:var(--bg2);flex:none}
+.it .i{flex:1;min-width:0}.it .i b{display:block;font-size:14px}.it .i span{color:var(--pr);font-weight:800;font-size:13px}
+.q{display:flex;align-items:center;gap:8px;font-weight:800}
+.q button{width:28px;height:28px;border-radius:50%;border:0;background:var(--a);color:var(--on);font-weight:900;cursor:pointer}
+.tot{display:flex;justify-content:space-between;font-weight:900;font-size:20px;margin:14px 0 10px}
+.wa{width:100%;border:0;border-radius:16px;padding:15px;font:900 16px system-ui;background:#25d366;color:#06240f;cursor:pointer}
+.wa:disabled{opacity:.5}
+.promo{font-weight:800;font-size:12px;background:#f4b98d;color:#0b0b0b;border-radius:999px;padding:3px 10px;width:fit-content}.pb{background:#0b0b0b;color:#f4b98d;border-radius:16px;padding:14px 18px;font-weight:800;text-align:center;margin-bottom:16px}.pn{background:var(--bg2);border-radius:12px;padding:10px 12px;font-size:13px;font-weight:700}.sz{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:4px}.sz small{color:var(--mu);font-weight:700}.szb{border:2px solid var(--bd);background:transparent;color:var(--tx);border-radius:10px;min-width:38px;padding:6px 8px;font:800 13px system-ui;cursor:pointer}.szb.on{background:var(--a);border-color:var(--a);color:var(--on)}.trk{display:flex;width:100%;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.trk::-webkit-scrollbar{display:none}.trk img{flex:none;width:100%;height:100%;object-fit:contain;scroll-snap-align:center}.cnt{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.65);color:#fff;font:700 12px system-ui;border-radius:999px;padding:3px 9px}.arw{position:absolute;top:50%;transform:translateY(-50%);width:32px;height:32px;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:20px;line-height:1;cursor:pointer}.arw.l{left:8px}.arw.r{right:8px}
+.th{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0}.thw{position:relative;width:54px;height:54px}.thw img{width:100%;height:100%;object-fit:cover;border-radius:8px}.thx,.thm{position:absolute;width:20px;height:20px;border:0;border-radius:50%;background:#0b0b0b;color:#fff;font-size:12px;cursor:pointer;line-height:1;padding:0}.thx{top:-6px;right:-6px}.thm{bottom:-6px;right:-6px;color:#f4b98d}
+[hidden]{display:none!important}.mt{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.mb{border:2px solid var(--bd);background:transparent;color:var(--tx);border-radius:14px;padding:12px 6px;font:800 14px system-ui;cursor:pointer}
+.mb.on{background:var(--a);border-color:var(--a);color:var(--on)}
+.fm{display:flex;flex-direction:column;gap:8px;margin-bottom:10px}.fm small{color:var(--mu)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.drawer{overflow-y:auto}.items{flex:none!important;max-height:34vh}
+</style></head>
+<body>
+<nav><span class="logo"><img src="img/0053357d488a541feada06219997d317.jpg" alt="Logo"><span id="nl">Parfums Shop</span></span>
+<div class="links"><a href="#tienda">Tienda</a><a href="#como">Cómo comprar</a><button class="cartbtn" id="cb">🛒<i id="cc">0</i></button></div></nav>
+<div class="hero"><img class="big" src="img/cb4128eba910d632231f0c6982033626.jpg" alt="Parfums Shop"><div class="slogan">Tu aroma, tu estilo, tu firma.</div><a class="cta" href="#tienda">Ver productos</a></div>
+<div class="cfg" id="cfg"><b>Datos de la tienda</b><input id="ct" placeholder="Nombre de tu tienda"><input id="cw" placeholder="WhatsApp: número con lada o tu link wa.me"><input id="cp2" type="number" placeholder="Precio promo de 2 gorras (ej. 650)"></div>
+<section id="tienda">
+<div class="chips" id="chips"></div><div class="pb" id="pb" hidden></div><div class="grid" id="grid"></div><div class="empty" id="empty" hidden>Aún no hay productos.</div></section>
+<section id="como"><h2>Así de fácil</h2><p class="lead">Sin registros ni vueltas.</p>
+<div class="steps"><div class="step"><b>1</b><h3>Escoge</h3><p>Agrega tus productos al carrito.</p></div><div class="step"><b>2</b><h3>Finaliza</h3><p>Pon tu nombre y toca el botón verde.</p></div><div class="step"><b>3</b><h3>Listo</h3><p>Te llega el pedido por WhatsApp y coordinamos pago y entrega.</p></div></div></section>
+<footer><span class="logo"><img src="img/0053357d488a541feada06219997d317.jpg" alt="Logo"><span id="fl">Parfums Shop</span></span>Gracias por tu visita 💜</footer>
+<div class="admin" id="admin" hidden></div>
+<div class="ov" id="ov"></div>
+<aside class="drawer" id="dr"><div class="dh"><h3>Tu carrito</h3><button class="btn" id="cx">Cerrar</button></div>
+<div class="items" id="its"></div>
+<div class="tot"><span>Total</span><span id="tt">$0</span></div>
+<div class="mt"><button class="mb" data-m="envio">📦 Envío</button><button class="mb" data-m="personal">🤝 Entrega personal</button></div>
+<div class="fm" id="fe" hidden><b>Datos para tu envío</b>
+<input id="e_nom" placeholder="Nombre completo" autocomplete="name"><input id="e_tel" type="tel" placeholder="Teléfono de contacto" autocomplete="tel">
+<input id="e_calle" placeholder="Calle y número (exterior e interior)" autocomplete="street-address"><input id="e_col" placeholder="Colonia">
+<div class="two"><input id="e_ciu" placeholder="Ciudad"><input id="e_est" placeholder="Estado"></div>
+<input id="e_cp" inputmode="numeric" placeholder="Código postal" autocomplete="postal-code"><input id="e_ref" placeholder="Referencias de la casa (opcional)"></div>
+<button class="wa" id="wa">Finalizar compra por WhatsApp</button><div id="pvb" hidden style="margin-top:12px;display:flex;flex-direction:column;gap:8px"><small style="color:var(--mu)">Este es tu pedido. Si el chat de WhatsApp se abre vacío, pégalo ahí (ya lo copiamos).</small><textarea id="pv" readonly style="min-height:150px"></textarea><button class="btn" id="cp">Copiar pedido</button></div></aside>
+<script>const DATA={"cfg": {"promo": 650, "sub": "Perfumes, gorras y crocs", "title": "Parfums Shop", "wa": "522284956852"}, "products": [{"cat": "Perfumes", "desc": "", "img": "e17ece26907e95a1e6e7c153b49d7fe8", "name": "Hawas Malibu", "price": "$850", "ts": -3, "id": "odyssey-bahamas"}, {"cat": "Perfumes", "desc": "", "img": "874a36e852aa334bd6097b20ad6f7e47", "name": "Armaf Odyssey Mega", "price": "$599", "ts": -2, "id": "odyssey-mega"}, {"cat": "Perfumes", "desc": "", "img": "3fe14379c243c429e9b0dc28b18101f9", "name": "Armaf Odyssey Mandarin Sky", "price": "$750", "ts": -1, "id": "odyssey-mandarin-sky"}, {"cat": "Perfumes", "desc": "", "img": "eaf6414714185df557706323863554f2", "name": "Afnan 9 AM", "price": "$600", "ts": 1, "id": "p1"}, {"cat": "Gorras", "desc": "", "img": "30225605e25915039f555a0f49750bfa", "name": "Gorra shifu ", "price": "$350", "ts": 2000001, "id": "gorra-01"}, {"cat": "Gorras", "desc": "", "img": "d2cf7fc1f60051484ad19396d3faed67", "name": "Gorra Rich or Dead", "price": "$350", "ts": 2000002, "id": "gorra-02"}, {"cat": "Gorras", "desc": "", "img": "2b08a0e55fd38e1cb781025abc9acdf4", "name": "Gorra Sad Forever", "price": "$350", "ts": 2000003, "id": "gorra-03"}, {"cat": "Gorras", "desc": "", "img": "1feed5a510438bbb7bf394ccdf654601", "name": "Gorra back pack boy", "price": "$350", "ts": 2000004, "id": "gorra-04"}, {"cat": "Gorras", "desc": "", "img": "eba2ac81884a5d90ed625733dc770257", "name": "Gorra For All Our Haters", "price": "$350", "ts": 2000005, "id": "gorra-05"}, {"cat": "Gorras", "desc": "", "img": "f99eb86e8fe2737b1f72289804e9f861", "name": "Gorra mago negra", "price": "$350", "ts": 2000006, "id": "gorra-06"}, {"cat": "Gorras", "desc": "", "img": "30e02c36d398fd925aa450ce3721cad7", "name": "Gorra barbas hats", "price": "$350", "ts": 2000007, "id": "gorra-07"}, {"cat": "Gorras", "desc": "", "img": "78739ac39c31bac10180211151774049", "name": "Gorra rico o muerto", "price": "$350", "ts": 2000008, "id": "gorra-08"}, {"cat": "Gorras", "desc": "", "img": "a1f1c35cc32779a1fbabf685b0e9e1fd", "name": "Gorra roja terciopelo", "price": "$350", "ts": 2000009, "id": "gorra-09"}, {"cat": "Gorras", "desc": "", "img": "b8280ca9f6f0fd659a46ce9c4da55369", "name": "Gorra barbas 77", "price": "$350", "ts": 2000010, "id": "gorra-10"}, {"cat": "Gorras", "desc": "", "img": "0460bd58f76d53abc3645e31fda7dd69", "name": "Gorra Rude Total Black", "price": "$350", "ts": 2000011, "id": "gorra-11"}, {"cat": "Gorras", "desc": "", "img": "815cfbd90039620bba9c2e4745b52abc", "name": "Gorra Dandy summer 2.0", "price": "$350", "ts": 2000012, "id": "gorra-12"}, {"cat": "Gorras", "desc": "", "img": "6a258a70305fbc969eb3eafb4ae94e44", "name": "Gorra chorme", "price": "$350", "ts": 2000013, "id": "gorra-13"}, {"cat": "Gorras", "desc": "", "img": "d5245ef0604b3bb8b381f84a8e7bede2", "name": "Gorra Racing", "price": "$350", "ts": 2000014, "id": "gorra-14"}, {"cat": "Gorras", "desc": "", "img": "8e394ac8dc6b51c155800227c9814ac8", "name": "Gorra murakami", "price": "$350", "ts": 2000015, "id": "gorra-15"}, {"cat": "Perfumes", "desc": "", "img": "0abfb006b0b32cbeb1c67faefa36ae1e", "name": "Nautica voyage", "price": "$250", "ts": 1797739104896, "id": "p1797739104896"}, {"cat": "Perfumes", "desc": "", "img": "4db60b74e7a157402ee28a179d75f808", "name": "Hawas verde parcial 90%", "price": "$600", "ts": 1797739107692, "id": "p1797739107692"}, {"cat": "Perfumes", "desc": "", "img": "0b231b356ea8a735e95151e9acca3701", "name": "Odyssey mango", "price": "$500", "ts": 1797739503099, "id": "p1797739503099"}, {"cat": "Tenis", "desc": "", "img": "7ed48f7a06b351b2edd8e4d235c2bcf7", "name": "Tenis 720 tortuga", "price": "$850", "sizes": "25,26,27,27", "ts": 1797739579119, "id": "p1797739579119"}, {"cat": "Tenis", "desc": "", "img": "c7e94a364d065859b734b51dcec88377", "name": "Air max 270", "price": "$850", "sizes": "25,26,27,28", "ts": 1797739580906, "id": "p1797739580906"}, {"cat": "Sudaderas", "desc": "", "img": "1ce2c75077862db9d20a8b9f55577ec2", "imgs": ["1ce2c75077862db9d20a8b9f55577ec2", "7174f3abfa7e41ac5de0b3be9f5507cf"], "name": "Hoodie essentials S26", "price": "$800", "sizes": "S,M,L", "ts": 1797776881491, "id": "p1797776881491"}, {"cat": "Sudaderas", "desc": "", "img": "f8321a5cae02674921c9f451f269ac15", "imgs": ["f8321a5cae02674921c9f451f269ac15", "9bfccfdace0d151b601d991a51528b49"], "name": "Hoodie essentials S22 color negro", "price": "$700", "sizes": "S,M,L", "ts": 1797777124507, "id": "p1797777124507"}, {"cat": "Sudaderas", "desc": "", "img": "5324e33408f34528a697781370cef696", "imgs": ["5324e33408f34528a697781370cef696", "6ba977c6ab1caa2e12eb13d243777782"], "name": "Hoodie essentials S22 color negro", "price": "$700", "sizes": "S,M,L", "ts": 1797777274886, "id": "p1797777274886"}, {"cat": "Sudaderas", "desc": "", "img": "47ccefd78606f864e67c30ebb303d540", "imgs": ["47ccefd78606f864e67c30ebb303d540", "93d98322bf61f07584ccbd11b3d29433"], "name": "Hoodie essentials S22 color negro", "price": "$700", "sizes": "S,M,L", "ts": 1797777275348, "id": "p1797777275348"}, {"cat": "Crocs", "desc": "", "img": "42e165abf92ebe021d294fc11b9d18f7", "imgs": ["42e165abf92ebe021d294fc11b9d18f7"], "name": "Crocs Ramon", "price": "$800", "sizes": "23,24,25,26,27,28", "ts": 1797777696830, "id": "p1797777696830"}, {"cat": "Crocs", "desc": "", "img": "bf07a6b46cdd67b95b61d223c45c65ee", "imgs": ["bf07a6b46cdd67b95b61d223c45c65ee"], "name": "Crocs Dinoco", "price": "$800", "sizes": "23,24,25,26,27,28", "ts": 1797777697369, "id": "p1797777697369"}, {"cat": "Crocs", "desc": "", "img": "5c590c9d227aa686f40ad8124715c636", "imgs": ["5c590c9d227aa686f40ad8124715c636"], "name": "Crocs Spiderman", "price": "$650", "sizes": "23,25", "ts": 1797777697616, "id": "p1797777697616"}, {"cat": "Crocs", "desc": "", "img": "34ec47515a2d9d771dc908d849421452", "imgs": ["34ec47515a2d9d771dc908d849421452"], "name": "Crocs Mate", "price": "$750", "sizes": "23,24,25,26,27,28", "ts": 1797777827310, "id": "p1797777827310"}]};</script>
+<script>
+(async()=>{
+const $=id=>document.getElementById(id);
+let db=null,assets=null,canEdit=false,editing=false,items=[],cfg={title:"Parfums Shop",sub:"Perfumes, gorras y crocs",wa:""},cat="Todos",cart={};
+try{cart=JSON.parse(localStorage.getItem('cart')||'{}')}catch(e){}
+const persist=()=>{try{localStorage.setItem('cart',JSON.stringify(cart))}catch(e){}};
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const num=s=>{const m=String(s||"").replace(/,/g,"").match(/\d+(\.\d+)?/);return m?parseFloat(m[0]):0};
+const money=n=>"$"+n.toLocaleString("es-MX");
+function hero(){$('nl').textContent=$('fl').textContent=cfg.title||"Mi tienda";document.title=cfg.title||"Mi tienda"}
+const pics=p=>{const a=Array.isArray(p.imgs)?p.imgs.filter(Boolean):[];if(!a.length&&p.img)a.push(p.img);return a};
+function photo(p){const d=el('div','ph');const a=pics(p);
+  const mk=id=>{const i=document.createElement('img');i.src="img/"+id+".jpg";i.alt=p.name||"";return i};
+  if(!a.length)d.textContent="Sin foto";
+  else if(a.length===1||editing)d.append(mk(a[0]));
+  else{const t=el('div','trk');a.forEach(id=>t.append(mk(id)));d.append(t);
+    const n=el('span','cnt','1/'+a.length);d.append(n);
+    t.onscroll=()=>{n.textContent=(Math.round(t.scrollLeft/t.clientWidth)+1)+'/'+a.length};
+    const pv=el('button','arw l','‹'),nx=el('button','arw r','›');
+    pv.onclick=()=>t.scrollBy({left:-t.clientWidth,behavior:'smooth'});nx.onclick=()=>t.scrollBy({left:t.clientWidth,behavior:'smooth'});d.append(pv,nx)}
+  if(p.cat&&!editing)d.append(el('span','tag',p.cat));return d}
+function setPics(p,l){p.imgs=l.slice();p.img=l[0]||"";if(db)db.doc("products/"+p.id).set(clean(p)).catch(()=>alert("No se pudo guardar"));render()}
+function viewCard(p){const c=el('div','card');c.append(photo(p));const b=el('div','body');
+  b.append(el('div','nm',p.name||"Producto"));if(p.price)b.append(el('div','pr',p.price));if(isCap(p))b.append(el('div','promo','🔥 2 x '+money(Number(cfg.promo)||650)));if(p.desc)b.append(el('div','ds',p.desc));
+  const sz=(p.sizes||"").split(",").map(x=>x.trim()).filter(Boolean);let pick="";
+  if(sz.length){const w=el('div','sz');w.append(el('small',null,'Talla:'));sz.forEach(x=>{const bt=el('button','szb',x);bt.onclick=()=>{pick=x;w.querySelectorAll('.szb').forEach(y=>y.classList.toggle('on',y===bt))};w.append(bt)});b.append(w)}
+  const a=el('button','add','Agregar al carrito 🛒');a.onclick=()=>{if(sz.length&&!pick){a.textContent='Elige tu talla 👆';setTimeout(()=>a.textContent='Agregar al carrito 🛒',1400);return}const k=p.id+(pick?'|'+pick:'');cart[k]=(cart[k]||0)+1;persist();drawCart();a.textContent='¡Agregado! ✓';setTimeout(()=>a.textContent='Agregar al carrito 🛒',1000)};
+  b.append(a);c.append(b);return c}
+function save(p,k,v){p[k]=v;if(db)db.doc("products/"+p.id).set(clean(p)).catch(()=>alert("No se pudo guardar"))}
+const clean=p=>{const{id,...r}=p;return r};
+function field(p,k,ph,area){const i=document.createElement(area?'textarea':'input');i.placeholder=ph;i.value=p[k]||"";i.onchange=()=>save(p,k,i.value);return i}
+function editCard(p){const c=el('div','card');c.append(photo(p));const b=el('div','body');
+  b.append(field(p,'name','Nombre'),field(p,'price','Precio, ej. $350'),field(p,'cat','Categoría, ej. Gorras'),field(p,'desc','Descripción',1),field(p,'sizes','Tallas separadas por coma, ej. 25, 26, 27'));
+  const row=el('div','row');
+  const list=pics(p).slice();
+  if(list.length){const th=el('div','th');list.forEach((id,ix)=>{const w=el('div','thw');const im=document.createElement('img');im.src="img/"+id+".jpg";w.append(im);
+    const x=el('button','thx','×');x.onclick=()=>{list.splice(ix,1);setPics(p,list)};w.append(x);
+    if(ix>0){const m=el('button','thm','★');m.title='Hacer principal';m.onclick=()=>{const it=list.splice(ix,1)[0];list.unshift(it);setPics(p,list)};w.append(m)}
+    th.append(w)});b.append(th)}
+  if(assets){const u=el('button','btn','＋ Agregar fotos');u.onclick=()=>{const f=document.createElement('input');f.type='file';f.accept='image/*';f.multiple=true;
+    f.onchange=async()=>{if(!f.files.length)return;u.textContent='Subiendo…';try{for(const file of f.files){const r=await assets.upload(file);list.push(r.id)}setPics(p,list)}catch(e){alert("No se pudo subir alguna foto");u.textContent='＋ Agregar fotos'}};f.click()};row.append(u)}
+  const d=el('button','btn del','Borrar');d.onclick=()=>{if(!db)return;d.textContent='¿Seguro? Toca otra vez';d.onclick=()=>db.doc("products/"+p.id).delete()};row.append(d);
+  b.append(row);c.append(b);return c}
+function render(){hero();document.body.classList.toggle('edit',editing);
+  const cats=["Todos",...new Set(items.map(i=>i.cat).filter(Boolean))];if(!cats.includes(cat))cat="Todos";
+  const ch=$('chips');ch.replaceChildren();cats.forEach(c=>{const b=el('button','chip'+(c===cat?' on':''),c);b.onclick=()=>{cat=c;render()};ch.append(b)});
+  const pb=$('pb');pb.hidden=cat.toLowerCase()!=='gorras';pb.textContent='🔥 PROMO GORRAS: llévate 2 por '+money(Number(cfg.promo)||650);
+  const g=$('grid');g.replaceChildren();const l=items.filter(i=>cat==="Todos"||i.cat===cat);$('empty').hidden=l.length>0;
+  l.forEach(p=>g.append(editing?editCard(p):viewCard(p)));drawCart()}
+const isCap=p=>(p.cat||"").trim().toLowerCase()==='gorras';
+function calc(){let t=0;const cp=[];
+  Object.keys(cart).forEach(k=>{const p=items.find(x=>x.id===k.split('|')[0]);if(!p)return;const u=num(p.price);if(isCap(p)){for(let i=0;i<cart[k];i++)cp.push(u)}else t+=u*cart[k]});
+  cp.sort((a,b)=>b-a);const promo=Number(cfg.promo)||650,pairs=Math.floor(cp.length/2);let ct=0;const full=cp.reduce((a,b)=>a+b,0);
+  for(let i=0;i<cp.length;i++){if(i<pairs*2){if(i%2===0)ct+=Math.min(promo,cp[i]+cp[i+1])}else ct+=cp[i]}
+  return {t:t+ct,pairs,promo,caps:cp.length,saved:full-ct}}
+function drawCart(){const box=$('its');box.replaceChildren();let n=0,t=0;
+  Object.keys(cart).forEach(id=>{const [pid,sz]=id.split('|');const p=items.find(x=>x.id===pid);if(!p){return}const q=cart[id];n+=q;
+    const r=el('div','it');const f0=pics(p)[0];if(f0){const i=document.createElement('img');i.src="img/"+f0+".jpg";r.append(i)}else r.append(el('div','t'));
+    const i=el('div','i');i.append(el('b',null,(p.name||"Producto")+(sz?" · Talla "+sz:"")),el('span',null,p.price||""));r.append(i);
+    const q2=el('div','q');const m=el('button',null,"−"),pl=el('button',null,"+");
+    m.onclick=()=>{cart[id]--;if(cart[id]<=0)delete cart[id];persist();drawCart()};pl.onclick=()=>{cart[id]++;persist();drawCart()};
+    q2.append(m,el('span',null,String(q)),pl);r.append(q2);box.append(r)});
+  if(!n)box.append(el('div','empty',"Tu carrito está vacío 🛒"));
+  const cc=calc();
+  if(cc.saved>0)box.append(el('div','pn','🔥 Promo aplicada: 2 gorras x '+money(cc.promo)+' (ahorras '+money(cc.saved)+')'));
+  else if(cc.caps===1)box.append(el('div','pn','🧢 Agrega otra gorra y llévate 2 x '+money(cc.promo)));
+  $('cc').textContent=n;$('tt').textContent=money(cc.t);$('wa').disabled=!n}
+let mode="";
+const updMode=()=>{document.querySelectorAll('.mb').forEach(b=>b.classList.toggle('on',b.dataset.m===mode));$('fe').hidden=mode!=='envio';$('wa').hidden=!mode};updMode();
+document.querySelectorAll('.mb').forEach(b=>b.onclick=()=>{mode=b.dataset.m;updMode()});
+$('wa').onclick=()=>{
+  if(!cfg.wa){alert("La tienda aún no tiene WhatsApp configurado.");return}
+  if(!mode){alert("Elige primero: Envío o Entrega personal.");return}
+  const v=id=>$(id).value.trim();let tipo;
+  if(mode==='envio'){
+    const need=[['e_nom','tu nombre completo'],['e_tel','tu teléfono'],['e_calle','tu calle y número'],['e_col','tu colonia'],['e_ciu','tu ciudad'],['e_est','tu estado'],['e_cp','tu código postal']];
+    for(const [id,l] of need){if(!v(id)){alert("Falta "+l+".");$(id).focus();return}}
+    tipo="📦 *ENVÍO*\n\n*Datos del cliente:*\nNombre: "+v('e_nom')+"\nTeléfono: "+v('e_tel')+"\nDirección: "+v('e_calle')+", Col. "+v('e_col')+"\nCiudad: "+v('e_ciu')+", "+v('e_est')+"\nC.P.: "+v('e_cp')+(v('e_ref')?"\nReferencias: "+v('e_ref'):"");
+  }else tipo="🤝 *ENTREGA PERSONAL*\n(Coordinar lugar y hora)";
+  const cc=calc();const t=cc.t;const lines=[];
+  Object.keys(cart).forEach(id=>{const [pid,sz]=id.split('|');const p=items.find(x=>x.id===pid);if(!p)return;lines.push((lines.length+1)+". "+cart[id]+" x "+(p.name||"Producto")+(sz?" (Talla "+sz+")":"")+(p.price?" — "+p.price:""))});
+  const msg="🛍️ *NUEVO PEDIDO — "+(cfg.title||"Tienda")+"*\n\n*Productos:*\n"+lines.join("\n")+(cc.saved>0?"\n🔥 Promo gorras: 2 x "+money(cc.promo)+" aplicada (ahorro "+money(cc.saved)+")":"")+"\n\n*Total aprox:* "+(t?money(t):"por confirmar")+(mode==='envio'?" (+ envío por confirmar)":"")+"\n\n*Tipo de entrega:* "+tipo;
+  $('pv').value=msg;$('pvb').hidden=false;
+  try{navigator.clipboard.writeText(msg)}catch(e){}
+  let url;
+  if(/^https?:\/\//.test(cfg.wa))url=cfg.wa+(cfg.wa.includes('?')?'&':'?')+'text='+encodeURIComponent(msg);
+  else url="https://wa.me/"+cfg.wa.replace(/\D/g,"")+"?text="+encodeURIComponent(msg);
+  window.open(url,"_blank")};
+$('cp').onclick=()=>{const p=$('pv');p.select();try{navigator.clipboard.writeText(p.value)}catch(e){try{document.execCommand('copy')}catch(_){}}$('cp').textContent='¡Copiado! ✓';setTimeout(()=>$('cp').textContent='Copiar pedido',1500)};
+const openC=o=>{$('dr').classList.toggle('on',o);$('ov').classList.toggle('on',o)};
+$('cb').onclick=()=>openC(true);$('cx').onclick=$('ov').onclick=()=>openC(false);
+function adminBar(){const a=$('admin');a.hidden=!canEdit;a.replaceChildren();if(!canEdit)return;
+  const t=el('button','btn pri',editing?'Listo':'✏️ Editar');t.onclick=()=>{editing=!editing;adminBar();render()};a.append(t);
+  if(editing){const n=el('button','btn','+ Producto');n.onclick=()=>{db.doc("products/p"+Date.now()).set({name:"Nuevo producto",price:"",cat:cat==="Todos"?"":cat,desc:"",img:"",ts:Date.now()})};a.append(n)}}
+['ct','cw','cp2'].forEach((id,n)=>{$(id).onchange=()=>{cfg[['title','wa','promo'][n]]=n===2?(Number($(id).value)||650):$(id).value;if(db)db.doc("settings/main").set(cfg);hero()}});
+const fillCfg=()=>{if(document.activeElement&&document.activeElement.closest('#cfg'))return;$('ct').value=cfg.title||"";$('cw').value=cfg.wa||"";$('cp2').value=cfg.promo||650};
+items=DATA.products;cfg={...cfg,...DATA.cfg};render();
+try{const u=await claude.use("user");canEdit=!!(await u?.canEdit())}catch(e){}
+try{assets=await claude.use("assets")}catch(e){}
+try{db=await claude.use("db")}catch(e){}
+adminBar();
+if(db){
+  db.doc("settings/main").onSnapshot(s=>{if(s.exists)cfg={...cfg,...s.data()};fillCfg();hero();render()});
+  db.collection("products").onSnapshot(s=>{items=s.docs.map(d=>({id:d.id,...d.data()})).sort((a,b)=>(a.ts||0)-(b.ts||0));
+    if(editing&&document.activeElement&&document.activeElement.closest('#grid'))return;render()});
+}
+})();
+</script></body></html>
